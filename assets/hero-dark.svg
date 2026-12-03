@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="280" viewBox="0 0 900 280" role="img" aria-label="Musaddaq Farid — Full-Stack Engineer and Solution Architect">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#040814"/>
+      <stop offset="55%" stop-color="#081026"/>
+      <stop offset="100%" stop-color="#0d1a3a"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1e3a8a" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#2563eb" stop-opacity="0.7"/>
+    </linearGradient>
+    <radialGradient id="glowBlue" cx="22%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#040814" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowCyan" cx="85%" cy="20%" r="45%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#040814" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1e293b" stroke-width="0.6" stroke-opacity="0.45"/>
+    </pattern>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'Cascadia Code', 'Fira Code', 'JetBrains Mono', Consolas, monospace; }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: 0.45; transform: scale(0.88); }
+      }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes scan {
+        0% { stroke-dashoffset: 240; }
+        100% { stroke-dashoffset: 0; }
+      }
+      .led { animation: pulse 2.2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      .cursor { animation: blink 1.1s step-end infinite; }
+      .accent-line { stroke-dasharray: 240; animation: scan 3.5s ease-in-out infinite alternate; }
+    </style>
+  </defs>
+
+  <rect x="2" y="2" width="896" height="276" rx="20" fill="url(#bgGrad)"/>
+  <rect x="2" y="2" width="896" height="276" rx="20" fill="url(#grid)"/>
+  <rect x="2" y="2" width="896" height="276" rx="20" fill="url(#glowBlue)"/>
+  <rect x="2" y="2" width="896" height="276" rx="20" fill="url(#glowCyan)"/>
+  <rect x="2" y="2" width="896" height="276" rx="20" fill="none" stroke="url(#borderGrad)" stroke-width="1.5"/>
+
+  <!-- Status Pill -->
+  <rect x="44" y="34" width="332" height="28" rx="14" fill="#0d1a3a" stroke="#1e3a8a" stroke-width="1"/>
+  <circle cx="62" cy="48" r="4.5" fill="#10b981" class="led"/>
+  <text x="76" y="52" class="mono" font-size="10.5" font-weight="600" fill="#cbd5e1" letter-spacing="0.6">SYSTEM ONLINE · DIRECT ENGINEERING</text>
+
+  <!-- Main Title & Role -->
+  <text x="44" y="108" class="sans" font-size="38" font-weight="800" fill="#f8fafc" letter-spacing="-0.5">MUSADDAQ FARID</text>
+  <text x="44" y="138" class="sans" font-size="16" font-weight="600" fill="#38bdf8">Full-Stack Engineer &amp; Solution Architect</text>
+  <line x1="44" y1="150" x2="260" y2="150" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" class="accent-line"/>
+
+  <!-- Description -->
+  <text x="44" y="176" class="sans" font-size="13.5" fill="#94a3b8">Engineering sub-second Next.js apps, multilingual PWAs,</text>
+  <text x="44" y="196" class="sans" font-size="13.5" fill="#94a3b8">dynamic financial engines &amp; hardened Linux VPS systems.</text>
+
+  <!-- Bottom Chips -->
+  <rect x="44" y="220" width="146" height="26" rx="8" fill="#0b1530" stroke="#1e3a8a" stroke-width="1"/>
+  <text x="117" y="237" text-anchor="middle" class="mono" font-size="11" fill="#e2e8f0">Pakpattan · Remote</text>
+
+  <rect x="200" y="220" width="118" height="26" rx="8" fill="#0b1530" stroke="#0284c7" stroke-width="1"/>
+  <text x="259" y="237" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#38bdf8">musaddaq.tech</text>
+
+  <rect x="328" y="220" width="144" height="26" rx="8" fill="#0b1530" stroke="#1e3a8a" stroke-width="1"/>
+  <text x="400" y="237" text-anchor="middle" class="mono" font-size="11" fill="#f59e0b">Zero Agency Bloat</text>
+
+  <!-- Right Terminal Card -->
+  <rect x="520" y="34" width="336" height="212" rx="14" fill="#050b1c" stroke="#1e3a8a" stroke-width="1.2"/>
+  <path d="M 520 48 Q 520 34 534 34 L 842 34 Q 856 34 856 48 L 856 66 L 520 66 Z" fill="#0b1530"/>
+  <line x1="520" y1="66" x2="856" y2="66" stroke="#1e3a8a" stroke-width="1"/>
+
+  <circle cx="538" cy="50" r="4.5" fill="#f43f5e"/>
+  <circle cx="554" cy="50" r="4.5" fill="#f59e0b"/>
+  <circle cx="570" cy="50" r="4.5" fill="#10b981"/>
+  <text x="588" y="54" class="mono" font-size="11" fill="#94a3b8">musaddaq@cloud-vps:~</text>
+
+  <text x="538" y="92" class="mono" font-size="11.5" fill="#38bdf8">$ musaddaq --inspect-arch</text>
+  <text x="538" y="116" class="mono" font-size="11" fill="#cbd5e1">&gt; core: Next.js 16 · TS · React 19</text>
+  <text x="538" y="138" class="mono" font-size="11" fill="#cbd5e1">&gt; data: Prisma · PostgreSQL · SQLite</text>
+  <text x="538" y="160" class="mono" font-size="11" fill="#cbd5e1">&gt; infra: Ubuntu · Nginx · PM2 · TLS</text>
+  <text x="538" y="182" class="mono" font-size="11" fill="#10b981">&gt; status: 5+ live apps · 99.98% up</text>
+  <text x="538" y="214" class="mono" font-size="11.5" fill="#f8fafc">$ ready --build-custom-software</text>
+  <rect x="772" y="203" width="7" height="13" fill="#38bdf8" class="cursor"/>
+</svg>
