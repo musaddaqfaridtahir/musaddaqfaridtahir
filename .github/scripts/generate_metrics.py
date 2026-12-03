@@ -238,10 +238,10 @@ def render_telemetry_svg(metrics: dict, mode: str) -> str:
 
     primary_lang = top_langs[0][0] if top_langs else "TypeScript"
     stats = [
-        ("Public Repos", str(metrics["public_repos"]), "Active Codebases"),
-        ("Contributions (1Y)", str(metrics["total_contributions"]), f"{metrics['active_days']} Active Days"),
-        ("Production Apps", "5+ Live", "Vercel & Linux VPS"),
-        ("Primary Stack", primary_lang, "Full-Stack Type-Safe"),
+        ("Public Repos", str(metrics["public_repos"]), "GitHub"),
+        ("Contributions (1Y)", str(metrics["total_contributions"]), f"{metrics['active_days']} active days"),
+        ("Live Projects", "5+", "Vercel & VPS"),
+        ("Primary Stack", primary_lang, "Full-stack web"),
     ]
 
     tiles_svg = []
@@ -298,11 +298,11 @@ def render_telemetry_svg(metrics: dict, mode: str) -> str:
   <rect x="2" y="2" width="896" height="236" rx="18" fill="url(#tBg_{mode})" stroke="{t['border']}" stroke-width="1.2"/>
 
   <rect x="24" y="22" width="416" height="196" rx="14" fill="{t['card']}" stroke="{t['border']}" stroke-width="1"/>
-  <text x="44" y="49" class="mono" font-size="11.5" font-weight="700" fill="{t['accent']}" letter-spacing="0.8">ENGINEERING TELEMETRY</text>
+  <text x="44" y="49" class="mono" font-size="11.5" font-weight="700" fill="{t['accent']}" letter-spacing="0.8">GITHUB OVERVIEW</text>
   {''.join(tiles_svg)}
 
   <rect x="460" y="22" width="416" height="196" rx="14" fill="{t['card']}" stroke="{t['border']}" stroke-width="1"/>
-  <text x="480" y="49" class="mono" font-size="11.5" font-weight="700" fill="{t['accent']}" letter-spacing="0.8">CODEBASE LANGUAGES (BY BYTES)</text>
+  <text x="480" y="49" class="mono" font-size="11.5" font-weight="700" fill="{t['accent']}" letter-spacing="0.8">LANGUAGES</text>
   <rect x="{bar_x}" y="{bar_y}" width="{bar_w}" height="{bar_h}" rx="6" fill="{t['tile']}"/>
   <g clip-path="url(#barClip_{mode})">
     {''.join(bar_segments)}
