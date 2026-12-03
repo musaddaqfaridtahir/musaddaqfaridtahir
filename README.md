@@ -4,11 +4,17 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-    <img alt="Musaddaq Farid — Full-Stack Software Engineer" src="./assets/hero-dark.svg" width="100%" />
+    <img alt="Hey, I'm Musaddaq — Full-Stack Web Developer" src="./assets/hero-dark.svg" width="100%" />
   </picture>
 </a>
 
-<br/><br/>
+<br/>
+
+<a href="https://musaddaq.tech">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&lines=Full-Stack+Developer+%7C+Next.js+%2B+Node.js;Building+Web+Apps%2C+Portals+%26+Custom+Tools;Frontend+%E2%80%A2+Backend+%E2%80%A2+Databases+%E2%80%A2+Linux+VPS;Let's+Build+Something+Amazing+Together!" alt="Typing SVG" />
+</a>
+
+<br/>
 
 <a href="https://musaddaq.tech">
   <img src="./assets/social/portfolio.svg" height="28" alt="Portfolio — musaddaq.tech" />
@@ -29,37 +35,108 @@
   <img src="./assets/social/tiktok.svg" height="28" alt="TikTok" />
 </a>
 
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=musaddaqfaridtahir&style=for-the-badge&color=38BDF8&labelColor=081026&label=PROFILE+VIEWS" height="28" alt="Profile Views" />
+
 </div>
-
-<br/>
-
-Full-stack software engineer focused on fast, reliable web apps with **Next.js**, **TypeScript**, and **PostgreSQL**, deployed across **Vercel** and **Ubuntu Linux (Nginx + PM2)**. Shipping client work and independent products at **[musaddaq.tech](https://musaddaq.tech)**.
 
 ---
 
-### Selected Projects
+## ⚡ About Me
+
+💻 **Full-Stack Web Developer** building production web apps and client products since **2022**
+
+💡 Passionate about **Next.js, TypeScript, Node.js & Databases** — writing clean code that loads fast
+
+🌍 Experience shipping multilingual platforms (including **Urdu Nastaleeq RTL**), fintech calculators, e-commerce stores & logistics portals
+
+🖥️ I manage my own **Ubuntu Linux VPS** deployments using **Nginx, PM2 & SSL** alongside **Vercel**
+
+🌱 Currently exploring **AI integrations**, workflow automation, and scalable SaaS architectures
+
+☕ Fun Fact: Half of my cleanest bug fixes happen right after a late-night cup of chai
+
+📫 Reach me directly on **[WhatsApp](https://wa.me/447749817796)** or visit **[musaddaq.tech](https://musaddaq.tech)**
+
+---
+
+## 🚀 What I Do
+
+<div align="center">
+
+| 🎨 Frontend Engineering | ⚙️ Backend & Systems | 🗄️ Databases & Cloud |
+|:---:|:---:|:---:|
+| Responsive Web Apps | Node.js & Express APIs | PostgreSQL & MySQL |
+| Next.js 16 & React 19 | Auth, RBAC & Validation | MongoDB, SQLite & Supabase |
+| TypeScript & Tailwind CSS | Installment & Tax Engines | Prisma ORM & Schema Design |
+| Multilingual RTL/LTR & PWAs | PDF Generation & Automation | Ubuntu VPS, Nginx & Vercel |
+
+</div>
+
+---
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+### 🎨 Frontend
+*Building fast, SEO-friendly, mobile-first interfaces with server-side rendering, smooth animations, and multilingual RTL/LTR layouts.*
+
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+
+### ⚙️ Backend
+*Developing structured RESTful APIs, server actions, role-based access control, automated PDF exports, and custom business logic.*
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma_ORM-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
+![TypeScript](https://img.shields.io/badge/Server_Actions-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+
+### 🗄️ Databases & Storage
+*Designing normalized relational schemas, query indexing, and reliable local/cloud storage for high-traffic web platforms.*
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+
+### ☁️ Cloud, VPS & Tools
+*Handling the full deployment pipeline from Git commits to hardened Ubuntu servers, Nginx reverse proxies, SSL, and CI/CD.*
+
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![PM2](https://img.shields.io/badge/PM2-2B037A?style=for-the-badge&logo=pm2&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+
+</div>
+
+---
+
+## 🌐 Live Projects
 
 | Project | Overview | Stack | Links |
 | :--- | :--- | :--- | :--- |
 | **AkhlaqiBaatein.com** | Trilingual Islamic quotes, Hadith & books web app (Urdu Nastaleeq RTL, Roman Urdu, English) with PDF export | `Next.js` `PWA` `PDF-Lib` | [Live](https://www.akhlaqibaatein.com) · [Repo](https://github.com/musaddaqfaridtahir/akhlaqibaatein) |
-| **MicroTools Suite** | Financial and daily utility calculators across 5 languages/regions (tax, solar, VAT, Hijri tools) | `Next.js` `TypeScript` `i18n` | [Live](https://micro-tools-liart.vercel.app) · [Repo](https://github.com/musaddaqfaridtahir/micro-tools) |
+| **MicroTools Suite** | Financial and everyday utility calculators across 5 languages/regions (tax, solar, VAT, Hijri tools) | `Next.js` `TypeScript` `i18n` | [Live](https://micro-tools-liart.vercel.app) · [Repo](https://github.com/musaddaqfaridtahir/micro-tools) |
 | **Tahir Brothers Estate** | Property listings and project showcase with search filters and WhatsApp inquiry flow | `Next.js` `React` `Tailwind` | [Live](https://tahir-estate-builders.vercel.app) · [Repo](https://github.com/musaddaqfaridtahir/TahirEstate-Builders) |
 | **Babu Electronics** | Appliance store with monthly installment calculator and direct WhatsApp ordering | `Next.js` `TypeScript` `Tailwind` | [Live](https://babu-electronics-three.vercel.app) · [Repo](https://github.com/musaddaqfaridtahir/BabuElectronics) |
 | **otrdispatch.us** | Dispatch portal and carrier onboarding site for US freight operations | `Next.js` `TypeScript` `VPS` | [Live](https://otrdispatch.us) |
 
 ---
 
-### Stack
-
-**Frontend:** ![Next.js](https://img.shields.io/badge/Next.js-081026?style=flat-square&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-081026?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-081026?style=flat-square&logo=typescript&logoColor=3178C6) ![JavaScript](https://img.shields.io/badge/JavaScript-081026?style=flat-square&logo=javascript&logoColor=F7DF1E) ![Tailwind CSS](https://img.shields.io/badge/Tailwind-081026?style=flat-square&logo=tailwindcss&logoColor=38BDF8)
-
-**Backend & Data:** ![Node.js](https://img.shields.io/badge/Node.js-081026?style=flat-square&logo=nodedotjs&logoColor=339933) ![Express](https://img.shields.io/badge/Express-081026?style=flat-square&logo=express&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-081026?style=flat-square&logo=prisma&logoColor=38BDF8) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-081026?style=flat-square&logo=postgresql&logoColor=4169E1) ![SQLite](https://img.shields.io/badge/SQLite-081026?style=flat-square&logo=sqlite&logoColor=003B57) ![MongoDB](https://img.shields.io/badge/MongoDB-081026?style=flat-square&logo=mongodb&logoColor=47A248) ![MySQL](https://img.shields.io/badge/MySQL-081026?style=flat-square&logo=mysql&logoColor=4479A1)
-
-**Infrastructure:** ![Ubuntu](https://img.shields.io/badge/Ubuntu-081026?style=flat-square&logo=ubuntu&logoColor=E95420) ![Nginx](https://img.shields.io/badge/Nginx-081026?style=flat-square&logo=nginx&logoColor=009639) ![PM2](https://img.shields.io/badge/PM2-081026?style=flat-square&logo=pm2&logoColor=2B037A) ![Docker](https://img.shields.io/badge/Docker-081026?style=flat-square&logo=docker&logoColor=2496ED) ![Vercel](https://img.shields.io/badge/Vercel-081026?style=flat-square&logo=vercel&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-081026?style=flat-square&logo=githubactions&logoColor=2088FF) ![Git](https://img.shields.io/badge/Git-081026?style=flat-square&logo=git&logoColor=F05032)
-
----
-
-### GitHub Activity
+## 📊 GitHub Analytics
 
 <div align="center">
 
@@ -85,7 +162,13 @@ Full-stack software engineer focused on fast, reliable web apps with **Next.js**
   <img alt="52-Week Contribution Matrix" src="./assets/activity-dark.svg" width="100%" />
 </picture>
 
-<br/><br/>
+</div>
+
+---
+
+## 🐍 Contribution Snake
+
+<div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/musaddaqfaridtahir/musaddaqfaridtahir/output/github-contribution-grid-snake-dark.svg" />
@@ -96,6 +179,8 @@ Full-stack software engineer focused on fast, reliable web apps with **Next.js**
 </div>
 
 ---
+
+## 🤝 Let's Connect
 
 <div align="center">
 
@@ -108,5 +193,9 @@ Full-stack software engineer focused on fast, reliable web apps with **Next.js**
 <a href="https://www.linkedin.com/in/musaddaqfarid/">
   <img src="./assets/social/linkedin-cta.svg" height="28" alt="Connect on LinkedIn" />
 </a>
+
+<br/><br/>
+
+### 💬 *"Build fast. Keep it clean. Ship it live."*
 
 </div>

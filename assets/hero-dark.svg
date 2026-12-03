@@ -1,41 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="200" viewBox="0 0 900 200" role="img" aria-label="Musaddaq Farid — Full-Stack Software Engineer">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="190" viewBox="0 0 900 190" role="img" aria-label="Hey, I'm Musaddaq — Full-Stack Web Developer">
   <defs>
-    <linearGradient id="hBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#060b18"/>
-      <stop offset="100%" stop-color="#0a1329"/>
+    <linearGradient id="waveDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#040814"/>
+      <stop offset="50%" stop-color="#0a193d"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
     </linearGradient>
-    <pattern id="hGrid" width="28" height="28" patternUnits="userSpaceOnUse">
-      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1e293b" stroke-width="0.5" stroke-opacity="0.35"/>
-    </pattern>
+    <radialGradient id="glowD" cx="50%" cy="30%" r="60%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#040814" stop-opacity="0"/>
+    </radialGradient>
     <style>
       .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
       .mono { font-family: 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, monospace; }
     </style>
   </defs>
 
-  <rect x="1" y="1" width="898" height="198" rx="14" fill="url(#hBg)"/>
-  <rect x="1" y="1" width="898" height="198" rx="14" fill="url(#hGrid)"/>
-  <rect x="1" y="1" width="898" height="198" rx="14" fill="none" stroke="#1e3a8a" stroke-opacity="0.7" stroke-width="1"/>
+  <path d="M 0 16 Q 0 0 16 0 L 884 0 Q 900 0 900 16 L 900 148 Q 680 195 450 156 Q 220 118 0 164 Z" fill="url(#waveDark)"/>
+  <path d="M 0 16 Q 0 0 16 0 L 884 0 Q 900 0 900 16 L 900 148 Q 680 195 450 156 Q 220 118 0 164 Z" fill="url(#glowD)"/>
+  <path d="M 0 164 Q 220 118 450 156 Q 680 195 900 148" fill="none" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="2"/>
 
-  <text x="42" y="72" class="sans" font-size="34" font-weight="700" fill="#f8fafc" letter-spacing="-0.6">Musaddaq Farid</text>
-  <text x="42" y="102" class="sans" font-size="16" font-weight="600" fill="#38bdf8">Full-Stack Software Engineer</text>
-  <text x="42" y="130" class="mono" font-size="12" fill="#94a3b8">Next.js · TypeScript · PostgreSQL · Linux VPS</text>
-
-  <rect x="42" y="148" width="118" height="26" rx="6" fill="#0f1d3d" stroke="#2563eb" stroke-opacity="0.7" stroke-width="1"/>
-  <text x="101" y="165" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#38bdf8">musaddaq.tech</text>
-
-  <rect x="170" y="148" width="142" height="26" rx="6" fill="#0f172a" stroke="#334155" stroke-width="1"/>
-  <text x="241" y="165" text-anchor="middle" class="mono" font-size="11" fill="#cbd5e1">Remote / Worldwide</text>
-
-  <!-- Right TypeScript Profile Block -->
-  <rect x="490" y="24" width="370" height="152" rx="10" fill="#050914" stroke="#1e293b" stroke-width="1"/>
-  <text x="508" y="46" class="mono" font-size="10.5" fill="#64748b">engineer.ts</text>
-  <line x1="490" y1="56" x2="860" y2="56" stroke="#1e293b" stroke-width="1"/>
-
-  <text x="508" y="80" class="mono" font-size="11.5"><tspan fill="#c084fc">const </tspan><tspan fill="#e2e8f0">engineer </tspan><tspan fill="#64748b">= {</tspan></text>
-  <text x="508" y="101" class="mono" font-size="11.5"><tspan fill="#38bdf8">  focus: </tspan><tspan fill="#86efac">"Web Apps &amp; Custom SaaS"</tspan><tspan fill="#64748b">,</tspan></text>
-  <text x="508" y="122" class="mono" font-size="11.5"><tspan fill="#38bdf8">  stack: </tspan><tspan fill="#fbbf24">["Next.js", "TS", "Postgres"]</tspan><tspan fill="#64748b">,</tspan></text>
-  <text x="508" y="143" class="mono" font-size="11.5"><tspan fill="#38bdf8">  infra: </tspan><tspan fill="#86efac">"Vercel &amp; Ubuntu (Nginx)"</tspan><tspan fill="#64748b">,</tspan></text>
-  <text x="508" y="164" class="mono" font-size="11.5" fill="#64748b">};</text>
+  <text x="450" y="76" text-anchor="middle" class="sans" font-size="38" font-weight="800" fill="#ffffff" letter-spacing="-0.5">Hey, I'm Musaddaq 👋</text>
+  <text x="450" y="110" text-anchor="middle" class="mono" font-size="14" font-weight="600" fill="#bae6fd">Full-Stack Web Developer  ·  Frontend  ·  Backend  ·  Databases</text>
 </svg>
