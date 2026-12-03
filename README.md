@@ -17,24 +17,24 @@
 <br/>
 
 <a href="https://musaddaq.tech">
-  <img src="https://img.shields.io/badge/Portfolio-musaddaq.tech-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=081026" alt="Portfolio" />
+  <img src="./assets/social/portfolio.svg" height="28" alt="Portfolio — musaddaq.tech" />
 </a>
 <a href="https://www.linkedin.com/in/musaddaqfarid/">
-  <img src="https://img.shields.io/badge/LinkedIn-musaddaqfarid-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=081026" alt="LinkedIn" />
+  <img src="./assets/social/linkedin.svg" height="28" alt="LinkedIn" />
 </a>
 <a href="https://wa.me/447749817796">
-  <img src="https://img.shields.io/badge/WhatsApp-Direct_Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=081026" alt="WhatsApp" />
+  <img src="./assets/social/whatsapp.svg" height="28" alt="WhatsApp" />
 </a>
 <a href="https://www.instagram.com/musaddaq.tech">
-  <img src="https://img.shields.io/badge/Instagram-@musaddaq.tech-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=081026" alt="Instagram" />
+  <img src="./assets/social/instagram.svg" height="28" alt="Instagram" />
 </a>
 <a href="https://www.facebook.com/musaddaq.tech">
-  <img src="https://img.shields.io/badge/Facebook-musaddaq.tech-1877F2?style=for-the-badge&logo=facebook&logoColor=white&labelColor=081026" alt="Facebook" />
+  <img src="./assets/social/facebook.svg" height="28" alt="Facebook" />
 </a>
 <a href="https://www.tiktok.com/@musaddaq.tech">
-  <img src="https://img.shields.io/badge/TikTok-@musaddaq.tech-38BDF8?style=for-the-badge&logo=tiktok&logoColor=white&labelColor=081026" alt="TikTok" />
+  <img src="./assets/social/tiktok.svg" height="28" alt="TikTok" />
 </a>
-<img src="https://komarev.com/ghpvc/?username=musaddaqfaridtahir&style=for-the-badge&color=38BDF8&labelColor=081026&label=PROFILE+VIEWS" alt="Profile Views" />
+<img src="https://komarev.com/ghpvc/?username=musaddaqfaridtahir&style=for-the-badge&color=38BDF8&labelColor=081026&label=PROFILE+VIEWS" height="28" alt="Profile Views" />
 
 </div>
 
@@ -158,9 +158,15 @@
 
 ### 🤝 Let's Engineer Your Next System
 
-[![Visit musaddaq.tech](https://img.shields.io/badge/🌐_Visit_Portfolio-musaddaq.tech-2563EB?style=for-the-badge&labelColor=081026)](https://musaddaq.tech)
-[![Chat on WhatsApp](https://img.shields.io/badge/💬_WhatsApp-+44_7749_817796-25D366?style=for-the-badge&labelColor=081026)](https://wa.me/447749817796)
-[![Connect on LinkedIn](https://img.shields.io/badge/💼_LinkedIn-Connect-0A66C2?style=for-the-badge&labelColor=081026)](https://www.linkedin.com/in/musaddaqfarid/)
+<a href="https://musaddaq.tech">
+  <img src="./assets/social/portfolio-cta.svg" height="28" alt="Visit musaddaq.tech" />
+</a>
+<a href="https://wa.me/447749817796">
+  <img src="./assets/social/whatsapp-cta.svg" height="28" alt="WhatsApp +44 7749 817796" />
+</a>
+<a href="https://www.linkedin.com/in/musaddaqfarid/">
+  <img src="./assets/social/linkedin-cta.svg" height="28" alt="Connect on LinkedIn" />
+</a>
 
 <br/>
 

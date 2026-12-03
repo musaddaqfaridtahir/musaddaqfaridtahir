@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="122" height="28" viewBox="0 0 122 28" role="img" aria-label="INSTAGRAM">
+  <defs>
+  <linearGradient id="igGrad" x1="15%" y1="100%" x2="85%" y2="0%">
+    <stop offset="0%" stop-color="#FEDA75"/>
+    <stop offset="25%" stop-color="#FA7E1E"/>
+    <stop offset="55%" stop-color="#D62976"/>
+    <stop offset="80%" stop-color="#962FBF"/>
+    <stop offset="100%" stop-color="#4F5BD5"/>
+  </linearGradient>
+</defs>
+  <rect x="0.5" y="0.5" width="121" height="27" rx="5" fill="#081026" stroke="#E4405F" stroke-opacity="0.65" stroke-width="1"/>
+  <g transform="translate(8, 6) scale(0.6667)">
+  <rect x="2" y="2" width="20" height="20" rx="5.5" fill="url(#igGrad)"/>
+  <rect x="5.6" y="5.6" width="12.8" height="12.8" rx="3.6" fill="none" stroke="#FFFFFF" stroke-width="1.8"/>
+  <circle cx="12" cy="12" r="3.1" fill="none" stroke="#FFFFFF" stroke-width="1.8"/>
+  <circle cx="15.8" cy="8.2" r="1.05" fill="#FFFFFF"/>
+</g>
+  <text x="30" y="18" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#F8FAFC" letter-spacing="0.6">INSTAGRAM</text>
+</svg>
